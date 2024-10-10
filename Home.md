@@ -1,4 +1,6 @@
+![pytest-vtestify](https://github.com/user-attachments/assets/a4d71178-342b-47f6-8cc6-f7a8ce2a9938)
 
+[![Downloads](https://static.pepy.tech/badge/pytest-vtestify)](https://pepy.tech/project/pytest-vtestify)
 # pytest-vtestify Documentation
 
 `pytest-vtestify` is a pytest plugin designed for visual assertion and image comparison, utilizing Structural Similarity Index (SSIM). This package is perfect for validating UI changes or detecting regressions in web and software interfaces.
